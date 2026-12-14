@@ -1,0 +1,7 @@
+.python/
+__pycache__/
+*.log
+*.whl
+python-*.exe
+python-*-embed-amd64.zip
+.env

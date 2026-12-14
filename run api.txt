@@ -1,0 +1,5 @@
+over  powershell
+cd D:\sepidar_read_api
+$env:SEPIDAR_API_KEY = "sep_2026_9d2b37f1c8b04eaab8b4ef90373aa0e5"
+$env:SEPIDAR_API_HOST = "0.0.0.0"
+.\.python\python.exe .\app.py
