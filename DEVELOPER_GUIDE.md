@@ -199,8 +199,8 @@ Party search (abbreviated):
   "role": "customer", "limit": 100, "offset": 0, "count": 1,
   "parties": [{
     "detail_id": 1389, "code": "50253",
-    "detail_title": "آقاي شيخ بهائي اصفهان", "party_id": 1630,
-    "name": "آقاي شيخ بهائي", "last_name": "اصفهان",
+    "detail_title": "rrrrrr xxxxxx", "party_id": 1630,
+    "name": "rrrrrr", "last_name": "xxxxxx",
     "is_customer": true, "is_supplier": false
   }]
 }
@@ -211,7 +211,7 @@ Balance response (exact decimal strings):
 ```json
 {
   "code": "50253", "detail_id": 1389,
-  "title": "آقاي شيخ بهائي اصفهان", "fiscal_year": "1405",
+  "title": "rrrrrr xxxxxx", "fiscal_year": "1405",
   "from_date": "2026-03-21", "to_date": "2027-03-20",
   "include_received_checks": true,
   "balances": {
