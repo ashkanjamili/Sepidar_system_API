@@ -44,7 +44,7 @@ The API exposes selected tables and, in v2, Sepidar's own party balance calculat
 
 ## Party codes and balance report
 
-`ACC.DL.Code` is the party's unique detail code shown in Sepidar's «کد» column. For the supplied screenshot, code `50253` maps to detail ID `1389` and party ID `1630` («آقاي شيخ بهائي اصفهان»).
+`ACC.DL.Code` is the party's unique detail code shown in Sepidar's «کد» column. For the supplied screenshot, code `50253` maps to detail ID `1389` and party ID `1630` («xxxxrrrr»).
 
 The v2 balance route calls Sepidar's read-only functions `GNR.fnGetPartyCustomerRemaining`, `GNR.fnGetPartyVendorRemaining`, and `GNR.fnGetPartyBrokerRemaining`, then uses `GNR.spReviewPartyRemainder` for the other and petty-cash factors. The `include_received_checks` option is passed into those routines. The report's total is the sum of customer, supplier, broker, other, and petty-cash balances. The other-account component is cumulative through the selected end date, including carried entries; customer/supplier/broker values use the selected date range and Sepidar's fiscal-year opening treatment.
 
